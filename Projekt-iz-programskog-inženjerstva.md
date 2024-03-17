@@ -13,3 +13,15 @@
 ## Pretpostavke i ovisnost
 ## Ostalo
 
+# Funkcionalni zahtjevi
+## Dinamika realizacije zahtjeva
+
+# Nefunkcionalni zahtjevi
+## Izgled softvera
+## Upotrebljivost softvera
+## Performanse softvera
+## Izvođenje softvera i okruženje
+## Sigurnost i privatnost
+## Ostalo
+## Skice zaslona
+
