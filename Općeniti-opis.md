@@ -1,6 +1,6 @@
-Perspektiva proizvoda
-Funkcije proizvoda
-Karakteristike korisnika 
-Ograničenja
-Pretpostavke i ovisnost
-Ostalo
+## Perspektiva proizvoda
+## Funkcije proizvoda
+## Karakteristike korisnika 
+## Ograničenja
+## Pretpostavke i ovisnost
+## Ostalo
