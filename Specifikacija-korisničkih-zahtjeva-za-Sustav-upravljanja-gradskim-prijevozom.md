@@ -23,10 +23,10 @@ GUI - Graphical User Interface, grafičko korisničko sučelje koje omogućuje i
 Ostatak dokumenta daje pregled ključnih značajki proizvoda, korisničkih specifikacija i ograničenja. Dodatno, uključuje funkcionalne i nefunkcionalne zahtjeve kao i skice zaslona. Funkcionalni zahtjevi usmjereni su na značajke i ograničenja sustava, a svakom zahtjevu dodijeljen je jedinstveni identifikator. Za razliku od funkcionalnih zahtjeva, nefunkcionalni zahtjevi odnose se na izgled, performanse, vrijeme izvođenja i okruženje softvera, kao i na sigurnost i privatnost. Skice zaslona na kraju dokumenta pružaju vizualni prikaz funkcionalnosti između korisnika i softverskog rješenja. Skice zaslona izrađene su u wireframe-u. Cilj im je pružiti vizualni prikaz kako bi naš sustav trebao izgledati i opisati kako bi naša aplikacija trebala raditi.
 
 # 2. Općeniti opis
-## Perspektiva proizvoda
+## 2.1 Perspektiva proizvoda
 Program “AutobusniPuls” inovativno je rješenje koje će transformirati rad gradskih autobusa u Varaždinu u svrhu poboljšanja kvalitete usluga javnog prijevoza. Od “AutobusniPulsa” se očekuje da značajno optimizira poslovanje tvrtke i osigura veću točnost i pouzdanost usluge. Uz trenutne zahtjeve, perspektiva proizvoda uzima u obzir buduće prilike za proširenje funkcionalnosti i integraciju s drugim sustavima. “AutobusniPuls” ima za cilj postati ključni alat za upravljanje javnim prijevozom, pružajući korisnicima intuitivno iskustvo putovanja, omogućujući tvrtki da zadrži visoke standarde kvalitete usluge. Ova proizvodna perspektiva čini temelj dugoročnog uspjeha “AutobusnogPulsea” kao ključnog čimbenika u modernizaciji i optimizaciji javnog prijevoza u gradu Varaždinu.
 
-## 2.1 Funkcija proizvoda 
+## 2.2 Funkcija proizvoda 
 Glavne funkcije sustava „AutobusniPuls“ koje bi htjeli integrirati su sljedeće:
 1. Planiranje ruta - omogućuje korisnicima planiranje optimalnih ruta putovanja, uključujući prikaz različitih mogućnosti putovanja i procijenjeno vrijeme dolaska.
 2. Praćenje lokacija autobusa u stvarnom vremenu - pruža mogućnost praćenja lokacije autobusa u realnom vremenu radi točnog informiranja putnika i optimizacije rasporeda vožnje.
@@ -38,20 +38,20 @@ Glavne funkcije sustava „AutobusniPuls“ koje bi htjeli integrirati su sljede
 8. Sustav za podršku korisnicima - pruža podršku korisnicima putem različitih kanala komunikacije poput telefona, e-pošte ili online chat-a radi rješavanja pitanja, pružanja informacija i rješavanja problema.
 9. Sigurnosne značajke - uključuje sigurnosne značajke poput autentikacije korisnika, šifriranja podataka i zaštite od neovlaštenog pristupa radi osiguranja sigurnosti sustava i podataka korisnika.
 
-## 2.2 Karakteristike korisnika 
+## 2.3 Karakteristike korisnika 
 Karakteristike korisnika aplikacije “AutobusniPuls” razlikuju se ovisno o njihovoj ulozi i potrebama. Administrativni korisnici poput voditelja i dispečera Gradskih autobusa Varaždin trebaju pristup naprednim funkcijama sustava kako bi učinkovito upravljali poslovanjem i osigurali visokokvalitetne usluge prijevoza. Korisnici službe za korisnike trebaju alate za komunikaciju s putnicima i rješavanje njihovih pitanja. Putnici su glavni korisnici aplikacije i koriste intuitivno sučelje kako bi im olakšali planiranje putovanja, pregled voznih redova, kupnju karata i primanje obavijesti o promjenama usluge. Različite dobne skupine i tehničko znanje mogu utjecati na preferencije korištenja aplikacije. Stoga je važno osigurati responzivno i dostupno sučelje svim korisnicima. Umirovljenici ili osobe s posebnim potrebama mogu imati posebne zahtjeve u pogledu pristupačnosti, dok mlađi korisnici mogu preferirati značajke kao što su integracija s društvenim mrežama ili personalizirani sadržaj.
 
-## 2.3 Ograničenja 
+## 2.4 Ograničenja 
 Zahtjev pouzdanosti - softversko rješenje mora biti stabilno i mora izdržat velik broj korisnika u vremenu<br/>
 Mobilna podrška – sustav mora sadržavati mobilnu podršku kako naši korisnici mogu „na putu“ provjeriti raspored autobusnih linija<br/>
 Sigurnost podataka – pošto se kupnja karata odvija online (bar dio), sustav mora bit siguran kako ne bi došlo do krađe bankovnih podataka ili identiteta<br/>
 Prilagodljivost promjenama u infrastrukturi / prometu – ukoliko dođe do promjene u stajalištima ili rasporedu, mora bit sposoban brzim promjenama bez velikih poteškoća, mora bit prilagodljiv<br/>
 Mora se uzeti u obzir kako ovaj sustav mogu koristiti osobe s slabom tehnološkom pismenošću ili umirovljenici ili djeca te mora bit jednostavan<br/>
 
-## 2.4 Pretpostavke i ovisnosti
+## 2.5 Pretpostavke i ovisnosti
 Kao što je navedeno pod ograničenja, moramo pretpostaviti da će se u budućnosti mijenjati autobusne linije, stanice i rasporedi te sustav mora biti prilagodljiv te se brzo ažurirati ukoliko dođe to takvih promjena. Također može doći do ažuriranja podataka ukoliko dođe do kvara autobusa ili nemogućnost vozača.  Ukratko naš softver ovisi o API-ju te ćemo morati ažurirati sustav ukoliko dođe do promjene API-ja.
 
-## 2.5 Ostalo
+## 2.6 Ostalo
 Naš sustav bi trebao voditi evidenciju trenutnih putnika u autobusu. Svaki puta kada putnika skenira svoju kartu povećava se broj putnika no nije osmišljeno kako bi se evidentiralo ako je putnik izašao iz autobusa.  
 
 # 3. Funkcionalni zahtjevi 
