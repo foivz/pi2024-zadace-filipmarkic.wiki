@@ -1,4 +1,3 @@
-# Specifikacija korisničkih zahtjeva za Sustav upravljanja gradskim prijevozom
  ## Uvod
 
  ### Svrha
