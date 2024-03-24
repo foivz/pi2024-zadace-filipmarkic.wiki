@@ -179,7 +179,7 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva
 
 # 5. Skice zaslona 
 ## 5.1 Skica zaslona za registraciju korisnika<br/>
-![skica zaslona 1](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/c73c8aaf-b4aa-4846-8ec6-b31c39aea3fd)<br/>
+![skica zaslona 6](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/3e54edb7-0cdd-471d-8b73-1cea30fa8105)<br/>
 ## 5.2 Skica zaslona za kupnju karata<br/>
 ![skica zaslona 2](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/941dbeac-ff9d-4816-a768-6a4066a70f9f)
 <br/>
