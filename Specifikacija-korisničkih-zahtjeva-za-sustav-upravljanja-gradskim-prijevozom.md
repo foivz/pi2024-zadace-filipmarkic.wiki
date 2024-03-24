@@ -179,16 +179,17 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva
 
 # 5. Skice zaslona 
 ## 5.1 Skica zaslona za registraciju korisnika<br/>
-![skica zaslona 6](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/3e54edb7-0cdd-471d-8b73-1cea30fa8105)<br/>
+![skica zaslona 1 2](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/2de10e16-ec9e-42f4-bedb-2adb6822390b)
+<br/>
 ## 5.2 Skica zaslona za kupnju karata<br/>
-![skica zaslona 2](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/941dbeac-ff9d-4816-a768-6a4066a70f9f)
+![skica zaslona 2 1](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/4099d86e-3c06-4de6-976a-83c0adf4b442)
 <br/>
 ## 5.3 Skica zaslona za lociranje autobusa<br/>
-![skica zaslona 3](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/38ea13a3-b25e-4cf0-89c0-f1fed4a1cdbd)
+![skica zaslona 3 1](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/f832e513-8b14-4795-8115-1c2cef7eddd3)
 <br/>
 ## 5.4 Skica zaslona za slanje obavijesti o kašnjenju autobusa<br/>
 ![skica zaslona 4](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/adf09584-476c-4550-bfc3-05a60b236ce1)
 <br/>
 ## 5.5 Skica zaslona za prikaz broja putnika<br/>
-![skica zaslona 5](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/282f2318-e89f-4afd-89c6-72b27796061a)
+![skica zaslona 5 1](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/ddb8457d-2298-4ed5-a0ad-e2d8cf73c3d0)
 <br/>
