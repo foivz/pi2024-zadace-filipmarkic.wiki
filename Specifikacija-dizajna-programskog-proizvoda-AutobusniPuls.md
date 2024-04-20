@@ -43,5 +43,7 @@ Alternativni procesi| (1-2) Kao i standardni proces <br> (3) Korisnik unosi datu
 ### 2.3.4. Dijagram aktivnosti _Prikaz prosječnog broja putnika_ 
 ![drugi dijagram aktivnosti](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/97bbaf2e-e2e0-49b7-b03b-d609ff9d78c4)
 ### 2.3.5. Dijagram klasa _Prikaz prosječnog broja putnika_
+![drugi dijagram klasa](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/4a54434b-f85a-44bb-a0bd-832914bae925)
+
 ## 2.4. Kompletan dijagram klasa
 ## 2.5. Kompletan model podataka (ERA dijagram)
