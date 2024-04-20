@@ -15,7 +15,7 @@ Stanje sustava nakon uspješnog izvršenja| Prikazani su podaci vezani uz pretra
 Iznimke| Unesena je autobusna stanica koja ne postoji/ nije registrirana u sustavu
 Stanje sustava nakon pojave iznimke| Dolazi upozorenje o pogrešnom/nepostojećem unosu naziva autobusne stanice
 Standardni proces| (1) Korisnik ulazi u aplikaciju <br> (2) Korisnik pretražuje autobusnu stanicu čije podatke želi saznati <br> (3) Sustav traži upisanu autobusnu stanicu <br> (4) Sustav pronalazi odabranu autobusnu stanicu <br> (5) Sustav prikazuje njene podatke na zaslonu uređaja
-Alternativni procesi| (4) Sustav nije uspio pronaći odabranu autobusnu stanicu <br> (5) Sustav vraća upozorenje korisniku o pogrešnom unosu naziva autobusne stanice
+Alternativni procesi| (4) Sustav nije uspio pronaći odabranu autobusnu stanicu <br> (5) Sustav vraća upozorenje korisniku o pogrešnom unosu naziva autobusne stanice / Nije primjenjivo
 
 ### 2.2.2. Skice ekrana uključenih u _Pregled detalja o autobusnim stanicama_
 ### 2.2.3. Dijagram slijeda _Pregled detalja o autobusnim stanicama_
