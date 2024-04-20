@@ -16,7 +16,7 @@ Iznimke| Unesena je autobusna stanica koja ne postoji/ nije registrirana u susta
 Stanje sustava nakon pojave iznimke| Dolazi upozorenje o pogrešnom/nepostojećem unosu naziva autobusne stanice
 Standardni proces| (1) Korisnik ulazi u aplikaciju <br> (2) Korisnik navigira do sekcije Autobusne stanice <br> (3) Korisnik pretražuje autobusnu stanicu čije podatke želi saznati <br> (4) Sustav traži upisanu autobusnu stanicu <br> (5) Sustav pronalazi odabranu autobusnu stanicu <br> (6) Sustav prikazuje njene podatke na zaslonu uređaja
 Alternativni procesi| (1-4) Kao i standardni proces <br> (5) Sustav nije uspio pronaći odabranu autobusnu stanicu <br> (6) Sustav vraća upozorenje korisniku o pogrešnom unosu naziva autobusne stanice 
-
+![prvi dijagram klasa](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/deb9f50c-fd2d-496f-a88c-510d57465c8d)
 ### 2.2.2. Skice ekrana uključenih u _Pregled detalja o autobusnim stanicama_
 ### 2.2.3. Dijagram slijeda _Pregled detalja o autobusnim stanicama_
 ### 2.2.4. Dijagram aktivnosti _Pregled detalja o autobusnim stanicama_
