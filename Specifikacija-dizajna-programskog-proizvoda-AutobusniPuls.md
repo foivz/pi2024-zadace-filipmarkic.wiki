@@ -1,4 +1,4 @@
-# Specifikacija dizajna programskog proizvoda AutobusniPuls
+# 2. Specifikacija dizajna programskog proizvoda AutobusniPuls
 ## 2.1. Opis slučajeva korištenja
 
 ## 2.2. Specifikacija slučaja korištenja <naziv UC1>
