@@ -35,7 +35,7 @@ Preduvjet| Korisnik je povezan na Internet
 Stanje sustava nakon uspješnog izvršenja| Prikazani su podaci vezani uz unešene parametre
 Iznimke| Korisnik nije unio određeni period za pretraživani datum
 Stanje sustava nakon pojave iznimke| Podaci se prikazuju za cijeli dan zbog toga što nije unesen specifičan period dana
-Standardni proces| (1) Korisnik ulazi u aplikaciju <br> (2) Korisnik navigira do sekcije broj putnika <br> (3) Korisnik unosi datum, period i autobusnu liniju <br> (4) Sustav generira podatke za zaddane parametre <br> (5) Sustav prikazuje najveći broj putnika na autobusnoj liniji u zadanom danu i periodu, te prikazuje dijagram kretnje broja putnika u oba smjera, u pojedinom periodu koji se nalazi u zadanom rasponu <br>
+Standardni proces| (1) Korisnik ulazi u aplikaciju <br> (2) Korisnik navigira do sekcije broj putnika <br> (3) Korisnik unosi datum, period i autobusnu liniju <br> (4) Sustav generira podatke za zadane parametre <br> (5) Sustav prikazuje najveći broj putnika na autobusnoj liniji u zadanom danu i periodu, te prikazuje dijagram kretnje broja putnika u oba smjera, u pojedinom periodu koji se nalazi u zadanom rasponu <br>
 Alternativni procesi| (1-2) Kao i standardni proces <br> (3) Korisnik unosi datum i autobusnu liniju <br> (4) Kao i standardni proces <br> (5) Sustav prikazuje najveći broj putnika na autobusnoj liniji u zadanom danu i periodu, te prikazuje dijagram kretnje broja putnika u oba smjera, u pojedinom periodu od početka do kraja dana tj. 00:00 - 24:00
 ### 2.3.2. Skice ekrana uključenih u _Prikaz prosječnog broja putnika_ 
 ### 2.3.3. Dijagram slijeda _Prikaz prosječnog broja putnika_
