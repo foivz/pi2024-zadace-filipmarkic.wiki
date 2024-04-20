@@ -14,8 +14,8 @@ Preduvjet| Korisnik je povezan na Internet
 Stanje sustava nakon uspješnog izvršenja| Prikazani su podaci vezani uz pretraživanu autobusnu stanicu
 Iznimke| Unesena je autobusna stanica koja ne postoji/ nije registrirana u sustavu
 Stanje sustava nakon pojave iznimke| Dolazi upozorenje o pogrešnom/nepostojećem unosu naziva autobusne stanice
-Standardni proces| (1) Korisnik ulazi u aplikaciju <br> (2) Korisnik pretražuje autobusnu stanicu čije podatke želi saznati <br> (3) Sustav traži upisanu autobusnu stanicu <br> (4) Sustav pronalazi odabranu autobusnu stanicu <br> (5) Sustav prikazuje njene podatke na zaslonu uređaja
-Alternativni procesi| (4) Sustav nije uspio pronaći odabranu autobusnu stanicu <br> (5) Sustav vraća upozorenje korisniku o pogrešnom unosu naziva autobusne stanice / Nije primjenjivo
+Standardni proces| (1) Korisnik ulazi u aplikaciju <br> (2) Korisnik navigira do sekcije Autobusne stanice <br> (3) Korisnik pretražuje autobusnu stanicu čije podatke želi saznati <br> (4) Sustav traži upisanu autobusnu stanicu <br> (5) Sustav pronalazi odabranu autobusnu stanicu <br> (6) Sustav prikazuje njene podatke na zaslonu uređaja
+Alternativni procesi| (5) Sustav nije uspio pronaći odabranu autobusnu stanicu <br> (6) Sustav vraća upozorenje korisniku o pogrešnom unosu naziva autobusne stanice 
 
 ### 2.2.2. Skice ekrana uključenih u _Pregled detalja o autobusnim stanicama_
 ### 2.2.3. Dijagram slijeda _Pregled detalja o autobusnim stanicama_
@@ -27,16 +27,16 @@ Alternativni procesi| (4) Sustav nije uspio pronaći odabranu autobusnu stanicu 
 ### 2.3.1. Detaljna specifikacija _Prikaz prosječnog broja putnika_
 Naziv|Opis
 -------------|----
-Naziv| Pregled detalja u autobusnim stanicama u AutobusnomPulsu
-Kratki opis| Korisnik unosi naziv autobusne stanice o kojoj želi saznati podatke
+Naziv| Prikaz prosječnog broja putnika u AutobusnomPulsu
+Kratki opis| Korisnik unosi parametre kako bi dobio uvid u popunjenost busa u određenom periodu dana
 Sudionici| Korisnik
-Okidači| Korisnik pristupa funkciji AutobusnogPulsa pregled detalja o autobusnim stanicama
+Okidači| Korisnik pristupa funkciji AutobusnogPulsa prikaz prosječnog broja putnika
 Preduvjet| Korisnik je povezan na Internet
-Stanje sustava nakon uspješnog izvršenja| Prikazani su podaci vezani uz pretraživanu autobusnu stanicu
-Iznimke| Unesena je autobusna stanica koja ne postoji/ nije registrirana u sustavu
-Stanje sustava nakon pojave iznimke| Dolazi upozorenje o pogrešnom/nepostojećem unosu naziva autobusne stanice
-Standardni proces| (1) Korisnik ulazi u aplikaciju <br> (2) Korisnik pretražuje autobusnu stanicu čije podatke želi saznati <br> (3) Sustav traži upisanu autobusnu stanicu <br> (4) Sustav pronalazi odabranu autobusnu stanicu <br> (5) Sustav prikazuje njene podatke na zaslonu uređaja
-Alternativni procesi| (4) Sustav nije uspio pronaći odabranu autobusnu stanicu <br> (5) Sustav vraća upozorenje korisniku o pogrešnom unosu naziva autobusne stanice / Nije primjenjivo
+Stanje sustava nakon uspješnog izvršenja| Prikazani su podaci vezani uz unešene parametre
+Iznimke| Korisnik nije unio određeni period za pretraživani datum
+Stanje sustava nakon pojave iznimke| Podaci se prikazuju za cijeli dan zbog toga što nije unesen specifičan period dana
+Standardni proces| (1) Korisnik ulazi u aplikaciju <br> (2) Korisnik navigira do sekcije broj putnika <br> (3) Korisnik unosi datum, period i autobusnu liniju <br> (4) Sustav generira podatke za zaddane parametre <br> (5) Sustav prikazuje najveći broj putnika na autobusnoj liniji u zadanom danu i periodu, te prikazuje dijagram kretnje broja putnika u oba smjera, u pojedinom periodu koji se nalazi u zadanom rasponu <br>
+Alternativni procesi| (3) Korisnik unosi datum i autobusnu liniju <br> (5) Sustav prikazuje najveći broj putnika na autobusnoj liniji u zadanom danu i periodu, te prikazuje dijagram kretnje broja putnika u oba smjera, u pojedinom periodu od početka do kraja dana tj. 00:00 - 24:00
 ### 2.3.2. Skice ekrana uključenih u _Prikaz prosječnog broja putnika_ 
 ### 2.3.3. Dijagram slijeda _Prikaz prosječnog broja putnika_
 ### 2.3.4. Dijagram aktivnosti _Prikaz prosječnog broja putnika_ 
