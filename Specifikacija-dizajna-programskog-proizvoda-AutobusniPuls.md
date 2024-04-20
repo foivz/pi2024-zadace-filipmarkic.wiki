@@ -6,16 +6,16 @@
 ### 2.2.1. Detaljna specifikacija _Pregled detalja o autobusnim stanicama_
 Naziv|Opis
 -------------|----
-Naziv|
-Kratki opis|
-Sudionici|
-Okidači|
-Preduvjet|
-Stanje sustava nakon uspješnog izvršenja|
-Iznimke|
-Stanje sustava nakon pojave iznimke|
-Standardni proces|
-Alternativni procesi|
+Naziv| Pregled detalja u autobusnim stanicama u AutobusnomPulsu
+Kratki opis| Korisnik unosi naziv autobusne stanice o kojoj želi saznati podatke
+Sudionici| Korisnik
+Okidači| Korisnik pristupa funkciji AutobusnogPulsa pregled detalja o autobusnim stanicama
+Preduvjet| Korisnik je povezan na Internet
+Stanje sustava nakon uspješnog izvršenja| Prikazani su podaci vezani uz pretraživanu autobusnu stanicu
+Iznimke| Unesena je autobusna stanica koja ne postoji/ nije registrirana u sustavu
+Stanje sustava nakon pojave iznimke| Dolazi upozorenje o pogrešnom/nepostojećem unosu naziva autobusne stanice
+Standardni proces| (1) Korisnik ulazi u aplikaciju <br> (2) Korisnik pretražuje autobusnu stanicu čije podatke želi saznati <br> (3) Sustav traži upisanu autobusnu stanicu <br> (4) Sustav pronalazi odabranu autobusnu stanicu <br> (5) Sustav prikazuje njene podatke na zaslonu uređaja
+Alternativni procesi| (4) Sustav nije uspio pronaći odabranu autobusnu stanicu <br> (5) Sustav vraća upozorenje korisniku o pogrešnom unosu naziva autobusne stanice
 
 ### 2.2.2. Skice ekrana uključenih u _Pregled detalja o autobusnim stanicama_
 ### 2.2.3. Dijagram slijeda _Pregled detalja o autobusnim stanicama_
