@@ -22,7 +22,8 @@ Alternativni procesi| (1-4) Kao i standardni proces <br> (5) Sustav nije uspio p
 ### 2.2.4. Dijagram aktivnosti _Pregled detalja o autobusnim stanicama_
 ![prvi dijagram aktivnosti](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/59f8887a-07e2-4ebe-8188-41d9f357061e)
 ### 2.2.5. Dijagram klasa _Pregled detalja o autobusnim stanicama_
-![prvi dijagram klasa](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/deb9f50c-fd2d-496f-a88c-510d57465c8d)
+![pravi prvi dijagram klasa](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/1384dd18-3bfd-4864-9a7b-022ce6f40040)
+
 ## 2.3. Specifikacija slučaja korištenja _Prikaz prosječnog broja putnika_
 
 ### 2.3.1. Detaljna specifikacija _Prikaz prosječnog broja putnika_
