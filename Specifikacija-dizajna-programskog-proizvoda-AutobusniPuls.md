@@ -18,6 +18,7 @@ Standardni proces| (1) Korisnik ulazi u aplikaciju <br> (2) Korisnik navigira do
 Alternativni procesi| (1-4) Kao i standardni proces <br> (5) Sustav nije uspio pronaći odabranu autobusnu stanicu <br> (6) Sustav vraća upozorenje korisniku o pogrešnom unosu naziva autobusne stanice 
 
 ### 2.2.2. Skice ekrana uključenih u _Pregled detalja o autobusnim stanicama_
+![druga skica zaslona](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/2f36388b-562c-4ff2-bbdc-f1a968321589)
 ### 2.2.3. Dijagram slijeda _Pregled detalja o autobusnim stanicama_
 ![prvi dijagram slijeda](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/0cfdf425-3498-481f-8193-1a5df240e4a2)
 
@@ -58,3 +59,4 @@ Alternativni procesi| (1-2) Kao i standardni proces <br> (3) Korisnik unosi datu
 
 ## 2.5. Kompletan model podataka (ERA dijagram)
 ![era dijagram](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/eb8e0468-e2d1-47b5-b9b4-1bf00f7010e6)
+
