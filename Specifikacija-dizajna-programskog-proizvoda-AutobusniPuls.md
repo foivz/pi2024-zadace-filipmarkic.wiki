@@ -19,6 +19,8 @@ Alternativni procesi| (1-4) Kao i standardni proces <br> (5) Sustav nije uspio p
 
 ### 2.2.2. Skice ekrana uključenih u _Pregled detalja o autobusnim stanicama_
 ### 2.2.3. Dijagram slijeda _Pregled detalja o autobusnim stanicama_
+![prvi dijagram slijeda](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/0cfdf425-3498-481f-8193-1a5df240e4a2)
+
 ### 2.2.4. Dijagram aktivnosti _Pregled detalja o autobusnim stanicama_
 ![prvi dijagram aktivnosti](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/59f8887a-07e2-4ebe-8188-41d9f357061e)
 ### 2.2.5. Dijagram klasa _Pregled detalja o autobusnim stanicama_
