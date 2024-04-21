@@ -47,4 +47,6 @@ Alternativni procesi| (1-2) Kao i standardni proces <br> (3) Korisnik unosi datu
 ![drugi dijagram klasa](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/4a54434b-f85a-44bb-a0bd-832914bae925)
 
 ## 2.4. Kompletan dijagram klasa
+![dijagram klasa sustava](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/b6a26d73-48b7-4861-a021-8eda0a5b47be)
+
 ## 2.5. Kompletan model podataka (ERA dijagram)
