@@ -43,6 +43,8 @@ Stanje sustava nakon pojave iznimke| Podaci se prikazuju za cijeli dan zbog toga
 Standardni proces| (1) Korisnik ulazi u aplikaciju <br> (2) Korisnik navigira do sekcije broj putnika <br> (3) Korisnik unosi datum, period i autobusnu liniju <br> (4) Sustav generira podatke za zadane parametre <br> (5) Sustav prikazuje prosječan broj putnika na autobusnoj liniji u zadanom danu i periodu, te prikazuje dijagram kretnje broja putnika u oba smjera, u pojedinom periodu koji se nalazi u zadanom rasponu <br>
 Alternativni procesi| (1-2) Kao i standardni proces <br> (3) Korisnik unosi datum i autobusnu liniju <br> (4) Kao i standardni proces <br> (5) Sustav prikazuje prosječan broj putnika na autobusnoj liniji u zadanom danu i periodu, te prikazuje dijagram kretnje broja putnika u oba smjera, u pojedinom periodu od početka do kraja dana tj. 00:00 - 24:00
 ### 2.3.2. Skice ekrana uključenih u _Prikaz prosječnog broja putnika_ 
+![prva skica zaslona](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/c49d30ba-53e3-44aa-a628-039a2d545fcb)
+
 ### 2.3.3. Dijagram slijeda _Prikaz prosječnog broja putnika_
 ![drugi dijagram slijeda](https://github.com/foivz/pi2024-zadace-filipmarkic/assets/150360331/24f1992b-2ba6-4ae2-bf91-a5cc15006aba)
 
